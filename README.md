@@ -1,4 +1,4 @@
-# RideXAI – Explainable Dynamic Ride-Sharing System
+# RideXAI – Explainable Dynamic Ride-Sharing Optimizer with Online Service Guarantees
 
 ## 1. Team Members
 
