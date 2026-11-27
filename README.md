@@ -67,6 +67,9 @@ The system also uses CSV files (`requests.csv` and `vehicles.csv`) to maintain s
 ## 5. System Architecture
 
 RideXAI follows a frontend–backend–database architecture.
+<p align="center">
+  <img src="architecture1.png" alt="RideXAI System Architecture" width="65%">
+</p>
 
 ### Frontend Layer
 - HTML for page structure.
